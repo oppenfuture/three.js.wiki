@@ -1,4 +1,6 @@
 ## dev -> r136-dev
 
+Besides [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide#r115--r116) r115 -> r136:
+
 - `Scene.bgToneMapped` now defaults to `true`. It used to default to `false`.
 - `platform` now requires `AudioContext`, `fetch`, `Request`, `Headers`, `createElementNS`, `requestAnimationFrame`, `cancelAnimationFrame`. It used to require `window`(only `.AudioContext`, `.URL` and `EventTarget`), `document`(only `.createElementNS` and `EventTarget`), `XMLHttpRequest`, `atob`.
