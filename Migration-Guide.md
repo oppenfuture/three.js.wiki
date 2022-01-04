@@ -1,5 +1,7 @@
 ## dev -> r136-dev
 
+**NOTE**: We still support HDR workflow without floating point texture extensions. You need to set `RGBELoader` and `HDRCubeTextureLoader`'s data type to `UnsignedByteType`.
+
 Besides [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide#r115--r116) r115 -> r136:
 
 - `Scene.bgToneMapped` now defaults to `true`. It used to default to `false`.
