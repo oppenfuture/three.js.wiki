@@ -1,6 +1,6 @@
 ## dev -> r136-dev
 
-**NOTE**: We still support HDR workflow without floating point texture extensions. You need to set `RGBELoader` and `HDRCubeTextureLoader`'s data type to `UnsignedByteType`.
+**NOTE**: We still support HDR workflow without floating point texture extensions. You need to set `RGBELoader` and `HDRCubeTextureLoader`'s data type to `UnsignedByteType`. `PMREMGenerator` still uses `RGBEFormat`.
 
 Besides [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide#r115--r116) r115 -> r136:
 
@@ -8,3 +8,4 @@ Besides [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guid
 - `platform` now requires `AudioContext`, `fetch`, `Request`, `Headers`, `createElementNS`, `requestAnimationFrame`, `cancelAnimationFrame`. It used to require `window`(only `.AudioContext`, `.URL` and `EventTarget`), `document`(only `.createElementNS` and `EventTarget`), `XMLHttpRequest`, `atob`.
 - `lowerNormalMap` of `MeshStandardMaterial` no longer affects uv transform.
 - `f90` of `MeshPhysicalMaterial` is removed(TBD).
+- `WebGLRenderer.setClearColor` and `Scene.background` now assumes the `Color` passed to them is in `sRGB` color space. When `WebGLRenderer.render` is called, the color will be converted to respect output encoding (`WebGLRenderer.outputEncoding` or render target texture encoding). However, `WebGLRenderer.clear` still directly calls `WebGLRenderingContext.clear` and does not perform color space conversion. If you want to clear the framebuffer in an encoding aware way, use `WebGLRenderer.clearEncodingAware`.
