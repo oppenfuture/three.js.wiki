@@ -1,3 +1,9 @@
+## r136-dev -> r137-dev
+
+**NOTE**: We still do sRGB decoding in GLSL in WebGL1 context, for supporting platforms without `sRGB` extension.
+
+See [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide#136--137) r136 -> r137.
+
 ## dev -> r136-dev
 
 **NOTE**: We still support HDR workflow without floating point texture extensions. You need to set `RGBELoader` and `HDRCubeTextureLoader`'s data type to `UnsignedByteType`. `PMREMGenerator` still uses `RGBEFormat`.
