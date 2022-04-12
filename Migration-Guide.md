@@ -2,7 +2,9 @@
 
 **NOTE**: We still do sRGB decoding in GLSL in WebGL1 context, for supporting platforms without `sRGB` extension.
 
-See [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide#136--137) r136 -> r137.
+Besides [Migration Guide](https://github.com/mrdoob/three.js/wiki/Migration-Guide#136--137) r136 -> r137.
+
+- `WebGLBackground` will be checked against camera layers when it's set to a texture. In this case, it has all layers enabled.
 
 ## dev -> r136-dev
 
